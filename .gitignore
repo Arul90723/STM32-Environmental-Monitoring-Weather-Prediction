@@ -1,0 +1,29 @@
+
+# IDE
+.vscode/
+.idea/
+
+# Arduino build files
+build/
+*.elf
+*.hex
+*.bin
+*.o
+
+# MATLAB temporary files
+*.asv
+*.m~
+*.slxc
+slprj/
+codegen/
+
+# Credentials
+.env
+.env.*
+secrets.h
+credentials.h
+config_local.h
+
+# System files
+.DS_Store
+Thumbs.db
