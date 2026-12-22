@@ -290,5 +290,8 @@ Add the names and GitHub profiles of your project team members here.
 - MathWorks MATLAB.
 
 ---
+## Circuit Diagram
+
+![STM32 Weather Station Circuit Diagram](images/circuit-diagram.png)
 
 **Built as an academic embedded systems and IoT project.**
