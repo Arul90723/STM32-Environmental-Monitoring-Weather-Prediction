@@ -294,4 +294,80 @@ Add the names and GitHub profiles of your project team members here.
 
 ![STM32 Weather Station Circuit Diagram](images/circuit-diagram.png)
 
+
+---
+
+## 📁 Repository Structure
+
+```text
+STM32-Environmental-Monitoring-Weather-Prediction/
+│
+├── README.md
+├── LICENSE
+├── .gitignore
+│
+├── docs/
+│   ├── system-architecture.md
+│   ├── hardware-connections.md
+│   ├── working-principle.md
+│   ├── testing-and-limitations.md
+│   └── images/
+│       └── circuit-diagram.png
+│
+├── firmware/
+│   ├── stm32/
+│   │   └── Environmental_Monitoring_STM32.ino
+│   └── esp8266/
+│       └── ThingSpeak_Upload_ESP8266.ino
+│
+├── matlab/
+│   ├── short_term_weather_prediction.m
+│   ├── weather_prediction_status.m
+│   ├── environmental_monitoring_dashboard.m
+│   └── environmental_trends.m
+│
+├── hardware/
+│   ├── components.md
+│   └── pin-configuration.md
+│
+└── demo/
+    └── demo-video-link.md
+```
+
+## 📚 Documentation
+
+- [System Architecture](docs/system-architecture.md)
+- [Hardware Connections](docs/hardware-connections.md)
+- [Working Principle](docs/working-principle.md)
+- [Testing and Limitations](docs/testing-and-limitations.md)
+- [Hardware Components](hardware/components.md)
+- [Pin Configuration](hardware/pin-configuration.md)
+
+## 💻 Source Code
+
+### STM32 Firmware
+[Environmental Monitoring STM32 Firmware](firmware/stm32/Environmental_Monitoring_STM32.ino)
+
+### ESP8266 Firmware
+[ThingSpeak Upload Firmware](firmware/esp8266/ThingSpeak_Upload_ESP8266.ino)
+
+### MATLAB Scripts
+- [Short-Term Weather Prediction](matlab/short_term_weather_prediction.m)
+- [Weather Prediction Status](matlab/weather_prediction_status.m)
+- [Environmental Monitoring Dashboard](matlab/environmental_monitoring_dashboard.m)
+- [Environmental Trends](matlab/environmental_trends.m)
+
+## 🔌 Circuit Diagram
+
+![STM32 Weather Station Circuit Diagram](docs/images/circuit-diagram.png)
+
+## 🎥 Project Demonstration
+
+See [Demo Video](demo/demo-video-link.md).
+
+## ⚠️ Disclaimer
+
+This is an academic prototype. Sensor readings and weather predictions are experimental. The MQ-135 indicator is not an official AQI measurement, and the rain sensor does not provide calibrated rainfall measurements.
+
+
 **Built as an academic embedded systems and IoT project.**
